@@ -1,7 +1,7 @@
 
 # Overview of the Houtan Android project
 
-## Goals of the Project / experience / implementation
+## Goals of the Project 
 * Be able to collect the nearby wiFi data with an Android phone.
 * Notify the user if the desired location has been reached.
 
