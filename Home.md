@@ -25,7 +25,7 @@
 
 ### Notification about approaching the destination
 * Make a text with dropdown where the user types in/searches for the destination. The dropdown gives hints of the locations that we have stored.
-* The app constantly (every 3-5 seconds) scans the nearby WiFi data and checks if there is a match with the location data that we have.
+* The app constantly scans the nearby WiFi data and checks if there is a match with the location data that we have.
 * To confirm the location, the detected data and stored data should have a signal strength and MAC address match of at least three Wifi signal records.
 * If it matches, the phone will vibrate and give a notification that the destination has been arrived.
 
